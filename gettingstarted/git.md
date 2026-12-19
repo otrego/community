@@ -53,7 +53,7 @@ git remote -v
 Update your repository with latest upstream changes from otrego/clamshell
 
 ```shell
-git pull upstream master
+git pull upstream main
 ```
 
 Update your remote repository on github with latest upstream changes
@@ -73,14 +73,14 @@ The general flow looks lishould be:
 
 Specifically, here's a full example workflow:
 
-1.  Merge any upstream changes into master.
+1.  Merge any upstream changes into main.
 
     ```shell
-    git checkout master
+    git checkout main
     git fetch upstream
-    git merge upstream/master
+    git merge upstream/main
 
-    # update my fork's master branch.
+    # update my fork's main branch.
     git push
     ```
 
@@ -94,18 +94,18 @@ Specifically, here's a full example workflow:
     git push origin somefeature
     ```
 
-3.  (Optional) If much time has passed, make sure your local master & feature
+3.  (Optional) If much time has passed, make sure your local main & feature
     branches are updated, running through 1. and then rebasing on top of that.
 
     ```shell
-    git checkout master
+    git checkout main
     git fetch upstream
-    git merge upstream/master
+    git merge upstream/main
     git push
 
     # Update feature branch
     git checkout somefeature
-    git merge master
+    git merge main
 
     git push
     ```
